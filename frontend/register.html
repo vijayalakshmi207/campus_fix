@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFix - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-left">
+            <h1>CampusFix</h1>
+            <p>Your Campus. Your Voice. Our Solution.</p>
+            <div class="illustration">🏫</div>
+            <h2>Join CampusFix</h2>
+            <p>Create an account and help make your campus better.</p>
+        </div>
+
+        <div class="login-right">
+            <h2>Create Account</h2>
+            <p>Register as a student</p>
+
+            <form id="registerForm">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Minimum 8 characters" minlength="8" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p id="message"></p>
+
+            <p class="register-text">
+                Already have an account?
+                <a href="index.html">Login</a>
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

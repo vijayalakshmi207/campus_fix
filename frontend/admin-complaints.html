@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Complaints | CampusFix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-dashboard">
+
+    <header class="admin-navbar">
+        <a href="admin.html" class="admin-brand">
+            <span class="admin-brand-icon">C</span>
+            CampusFix
+        </a>
+
+        <span class="admin-portal-label">ADMIN PORTAL</span>
+
+        <button class="admin-logout-btn" onclick="logout()">
+            Logout
+        </button>
+    </header>
+
+    <main class="admin-container">
+
+        <a href="admin.html" style="color:#6c55c9;text-decoration:none;">
+            ← Back to Dashboard
+        </a>
+
+        <section style="margin-top:25px;">
+            <h1>All Complaints</h1>
+            <p style="color:#858197;">
+                View and manage complaints submitted by students.
+            </p>
+        </section>
+
+        <section id="adminComplaints" style="margin-top:30px;">
+            <p>Loading complaints...</p>
+        </section>
+
+    </main>
+
+    <footer class="admin-footer">
+        CampusFix © 2026 · Admin Management Portal
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFix | Submit Complaint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portal-body">
+
+    <main class="portal-container">
+        <header class="portal-header">
+            <h2>CampusFix</h2>
+            <a href="student.html">← Back to Home</a>
+        </header>
+
+        <section class="content-panel">
+            <h2>Submit a Complaint</h2>
+            <p class="panel-description">Please provide details about your campus issue.</p>
+
+            <form id="newComplaintForm">
+                <label>Complaint Title</label>
+                <input type="text" id="title" placeholder="Enter complaint title" required>
+
+                <label>Description</label>
+                <textarea id="description" rows="5"
+                    placeholder="Describe your issue..." required></textarea>
+
+                <label>Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Maintenance">Maintenance</option>
+                    <option value="Infrastructure">Infrastructure</option>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit" class="primary-button">
+                    Submit Complaint
+                </button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

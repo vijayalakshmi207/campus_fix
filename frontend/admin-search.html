@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Complaints | CampusFix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-dashboard">
+
+    <header class="dashboard-header">
+        <a href="admin.html" class="brand">
+            <span class="brand-icon">C</span>
+            <span>CampusFix</span>
+        </a>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <div>
+                <p class="welcome-label">FACULTY PORTAL</p>
+                <h1>Search & Filter Complaints</h1>
+                <p class="welcome-description">
+                    Find and manage student complaints efficiently.
+                </p>
+            </div>
+            <div class="welcome-icon">🔎</div>
+        </section>
+
+        <section class="actions-section">
+
+            <div class="section-heading">
+                <h2>Complaint Filters</h2>
+                <p>Select your criteria to find specific complaints.</p>
+            </div>
+
+            <div class="admin-search-panel">
+
+                <div class="search-field">
+                    <label for="category">Complaint Category</label>
+                    <select id="category">
+                        <option value="">All Categories</option>
+                        <option value="Maintenance">Maintenance</option>
+                        <option value="Cleanliness">Cleanliness</option>
+                        <option value="Electrical">Electrical</option>
+                        <option value="Water">Water</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="search-field">
+                    <label for="status">Complaint Status</label>
+                    <select id="status">
+                        <option value="">All Statuses</option>
+                        <option value="PENDING">Pending</option>
+                        <option value="IN_PROGRESS">In Progress</option>
+                        <option value="RESOLVED">Resolved</option>
+                    </select>
+                </div>
+
+                <div class="admin-search-actions">
+                    <button type="button" id="resetSearch">Reset</button>
+                    <button type="button" id="searchButton">Search Complaints</button>
+                </div>
+
+            </div>
+
+            <div id="searchResults" class="complaint-list"></div>
+
+            <a href="admin.html" class="back-link">
+                ← Back to Faculty Dashboard
+            </a>
+
+        </section>
+    </main>
+
+    <footer class="dashboard-footer">
+        CampusFix © 2026 · Making campus better, together.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

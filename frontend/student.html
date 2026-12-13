@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | CampusFix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="student-dashboard">
+
+    <header class="dashboard-header">
+        <a href="student.html" class="brand">
+            <span class="brand-icon">C</span>
+            <span>CampusFix</span>
+        </a>
+
+        <button class="logout-btn" onclick="logout()">
+            <span>↪</span> Logout
+        </button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <div>
+                <p class="welcome-label">STUDENT PORTAL</p>
+                <h1 id="welcome">Welcome back, Student!</h1>
+                <p class="welcome-description">
+                    Your campus concerns matter. Manage your complaints
+                    easily from one place.
+                </p>
+            </div>
+            <div class="welcome-icon">🎓</div>
+        </section>
+
+        <section class="actions-section">
+            <div class="section-heading">
+                <h2>What would you like to do?</h2>
+                <p>Choose an option to continue.</p>
+            </div>
+
+            <div class="action-grid">
+
+                <a href="submit.html" class="action-card">
+                    <div class="action-icon purple-icon">＋</div>
+                    <h3>Submit a Complaint</h3>
+                    <p>
+                        Report a campus issue and let the
+                        administration know about it.
+                    </p>
+                    <span class="card-link">
+                        Submit now <span>→</span>
+                    </span>
+                </a>
+
+                <a href="my-complaints.html" class="action-card">
+                    <div class="action-icon blue-icon">☷</div>
+                    <h3>My Complaints</h3>
+                    <p>
+                        View your submitted complaints and
+                        track their current status.
+                    </p>
+                    <span class="card-link">
+                        View complaints <span>→</span>
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="dashboard-footer">
+        CampusFix © 2026 · Making campus better, together.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

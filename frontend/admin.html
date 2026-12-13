@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard | CampusFix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-dashboard student-dashboard">
+
+    <header class="dashboard-header">
+
+        <a href="admin.html" class="brand">
+            <span class="brand-icon">C</span>
+            <span>CampusFix</span>
+        </a>
+
+        <button class="logout-btn" onclick="logout()">
+            <span>↪</span> Logout
+        </button>
+
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+
+            <div>
+                <p class="welcome-label">FACULTY PORTAL</p>
+
+                <h1 id="adminWelcome">Welcome back, Faculty!</h1>
+
+                <p class="welcome-description">
+                    Manage student complaints, review reported issues
+                    and help make your campus better.
+                </p>
+            </div>
+
+            <div class="welcome-icon">🏢</div>
+
+        </section>
+
+        <section class="actions-section">
+
+            <div class="section-heading">
+                <h2>What would you like to do?</h2>
+                <p>Choose an option to continue.</p>
+            </div>
+
+            <div class="action-grid">
+
+                <a href="admin-complaints.html" class="action-card">
+
+                    <div class="action-icon purple-icon">☷</div>
+
+                    <h3>All Complaints</h3>
+
+                    <p>
+                        View complaints submitted by students,
+                        review details and update their status.
+                    </p>
+
+                    <span class="card-link">
+                        View complaints <span>→</span>
+                    </span>
+
+                </a>
+
+                <a href="admin-search.html" class="action-card">
+
+                    <div class="action-icon blue-icon">⌕</div>
+
+                    <h3>Search & Filter</h3>
+
+                    <p>
+                        Find complaints by category and
+                        filter them according to their status.
+                    </p>
+
+                    <span class="card-link">
+                        Search complaints <span>→</span>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="dashboard-footer">
+        CampusFix © 2026 · Making campus better, together.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
